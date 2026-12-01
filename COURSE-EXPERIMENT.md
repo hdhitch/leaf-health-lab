@@ -39,7 +39,7 @@ Choose one validation image path from `"%USERPROFILE%\leaf-health-runs\baseline\
 
 ```bat
 python -m src.feature_maps --checkpoint "%USERPROFILE%\leaf-health-runs\baseline\best.pt" --image "PATH_FROM_CSV" --out "%USERPROFILE%\leaf-health-runs\baseline\val\feature_maps.png"
-python -m src.feature_maps --checkpoint "%USERPROFILE%\leaf-health-runs\course_residual\best.pt" --image "PATH_FROM_CSV" /val/feature_maps.png
+python -m src.feature_maps --checkpoint "%USERPROFILE%\leaf-health-runs\course_residual\best.pt" --image "PATH_FROM_CSV" --out "%USERPROFILE%\leaf-health-runs\course_residual\val\feature_maps.png"
 ```
 
 Each tile displays three feature channels together. Inspect where activations appear on the leaf and in the background. The colors stand for channel responses. Each tile has its own scale, and independently trained networks may learn different filters in the same channel positions. Treat these images as exploratory observations about activations. They do not establish which pixels caused the final prediction.
