@@ -57,7 +57,6 @@ def evaluate(args):
         if state["manifest_sha256"] != digest:
             raise ValueError("Internal evaluation must use the training run's manifest.")
 
-    # Match validation preprocessing from training unless explicitly overridden
     trained_bg = state.get("bg_mode", "none")
     default_eval_bg = "remove" if trained_bg == "remove" else "none"
     eval_bg = args.bg_mode if args.bg_mode is not None else default_eval_bg
