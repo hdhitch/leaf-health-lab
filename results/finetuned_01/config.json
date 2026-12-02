@@ -1,0 +1,20 @@
+{
+  "model": "finetuned",
+  "classes": [
+    "Potato___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Tomato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight"
+  ],
+  "size": 224,
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 5,
+  "lr": 0.0001,
+  "manifest": "data/manifest.csv",
+  "manifest_sha256": "a007e0fb9d15d91a37fb75ad19ec7008abde9be21c376ed29659a381c7995deb",
+  "init": "C:\\Users\\hdhit\\leaf-health-runs\\frozen_01\\best.pt",
+  "device": "cpu"
+}
