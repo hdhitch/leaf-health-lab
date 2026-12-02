@@ -52,7 +52,13 @@ def evaluate(args):
         digest = hashlib.sha256(args.manifest.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
         if state["manifest_sha256"] != digest:
             raise ValueError("Internal evaluation must use the training run's manifest.")
-    dataset = LeafDataset(args.manifest, args.split, size=state["size"])
+
+    # Match validation preprocessing from training unless explicitly overridden
+    trained_bg = state.get("bg_mode", "none")
+    default_eval_bg = "remove" if trained_bg == "remove" else "none"
+    eval_bg = args.bg_mode if args.bg_mode is not None else default_eval_bg
+
+    dataset = LeafDataset(args.manifest, args.split, size=state["size"], training=False, bg_mode=eval_bg)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model.to(device)
     rows = []
@@ -63,8 +69,9 @@ def evaluate(args):
                 rows.append((path, CLASSES[actual], CLASSES[pred], score))
     out = args.out or args.checkpoint.parent / args.split
     out.mkdir(parents=True, exist_ok=True)
+    run_name = args.checkpoint.parent.name
     summarize(pd.DataFrame(rows, columns=["path", "true_label", "pred_label", "score"]),
-              out, f"{state['model']} | {args.split} | {len(rows)} leaf images")
+              out, f"{run_name} | {args.split} | {len(rows)} leaf images")
 
 
 if __name__ == "__main__":
@@ -72,5 +79,6 @@ if __name__ == "__main__":
     parser.add_argument("--checkpoint", type=Path, required=True)
     parser.add_argument("--manifest", type=Path, default=Path("data/manifest.csv"))
     parser.add_argument("--split", choices=["val", "test", "external"], default="val")
+    parser.add_argument("--bg-mode", choices=["none", "remove"], default=None)
     parser.add_argument("--out", type=Path)
     evaluate(parser.parse_args())
