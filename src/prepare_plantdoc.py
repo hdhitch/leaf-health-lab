@@ -12,6 +12,7 @@ BASE = ("https://raw.githubusercontent.com/pratikkayal/PlantDoc-Object-Detection
 LABEL_MAP = {
     "Potato leaf early blight": "Potato___Early_blight",
     "Potato leaf late blight": "Potato___Late_blight",
+    "Tomato leaf": "Tomato___healthy",
     "Tomato Early blight leaf": "Tomato___Early_blight",
     "Tomato leaf late blight": "Tomato___Late_blight",
 }
@@ -55,6 +56,7 @@ LABEL_MAP = {
     "Potato leaf early blight": "Potato___Early_blight",
     "Potato leaf late blight": "Potato___Late_blight",
     "Tomato leaf": "Tomato___healthy",  # verify exact string in src/labels.py
+    "Tomato leaf": "Tomato___healthy",
     "Tomato Early blight leaf": "Tomato___Early_blight",
     "Tomato leaf late blight": "Tomato___Late_blight",
 }
