@@ -47,6 +47,10 @@ def summarize(frame, out, title):
 
 
 def evaluate(args):
+    args.checkpoint = args.checkpoint.expanduser()
+    if args.out is not None:
+        args.out = args.out.expanduser()
+
     model, state = load_checkpoint(args.checkpoint)
     if args.split != "external":
         digest = hashlib.sha256(args.manifest.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
