@@ -1,0 +1,7 @@
+{
+  "sample_count": 604,
+  "joint_accuracy": 0.9701986754966887,
+  "crop_accuracy": 0.9850993377483444,
+  "condition_accuracy": 0.9850993377483444,
+  "macro_f1_supported_classes": 0.9645283212099068
+}

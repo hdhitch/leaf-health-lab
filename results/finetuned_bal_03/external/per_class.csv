@@ -1,0 +1,7 @@
+label,support,precision,recall,f1
+Potato___healthy,0,0.0,,
+Potato___Early_blight,8,0.0,0.0,0.0
+Potato___Late_blight,8,0.5,0.5,0.5
+Tomato___healthy,8,0.0,0.0,0.0
+Tomato___Early_blight,9,0.2903225806451613,1.0,0.45
+Tomato___Late_blight,10,0.6666666666666666,0.2,0.3076923076923077

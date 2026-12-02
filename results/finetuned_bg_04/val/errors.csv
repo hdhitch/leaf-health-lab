@@ -1,0 +1,19 @@
+path,true_label,pred_label,score
+data/images/Tomato___Early_blight/a7782a03-c8c5-459a-af4c-fbca70cea302___RS_Erly.B 8303.JPG,Tomato___Early_blight,Potato___Early_blight,0.9975777268409729
+data/images/Tomato___Early_blight/d4d20c99-4cf3-4ecc-95ae-a964560cfeed___RS_Erly.B 9604.JPG,Tomato___Early_blight,Tomato___Late_blight,0.9963411688804626
+data/images/Tomato___Early_blight/859a134c-51f7-4294-bd1a-78140d775bca___RS_Erly.B 8327.JPG,Tomato___Early_blight,Tomato___Late_blight,0.996063768863678
+data/images/Tomato___Early_blight/fe46f781-a40c-4c73-9e2c-50872f1ab370___RS_Erly.B 8348.JPG,Tomato___Early_blight,Potato___Early_blight,0.965000331401825
+data/images/Potato___healthy/c07db642-c675-4066-99b6-56bc8207fb37___RS_HL 4164.JPG,Potato___healthy,Potato___Late_blight,0.9504326581954956
+data/images/Tomato___Late_blight/e3c4a4e5-4ec3-404f-8dbd-7de9dd3f184a___RS_Late.B 5073.JPG,Tomato___Late_blight,Tomato___Early_blight,0.947891354560852
+data/images/Tomato___Early_blight/583a02eb-f2f2-4a62-8455-f77e08fc19c4___RS_Erly.B 8266.JPG,Tomato___Early_blight,Tomato___Late_blight,0.9273850917816162
+data/images/Potato___Late_blight/cba4be0b-2554-4a9e-8dd0-94cbb2467388___RS_LB 3335.JPG,Potato___Late_blight,Tomato___Late_blight,0.9177641868591309
+data/images/Tomato___Early_blight/16dcb9cd-05ab-46d3-b76e-d19c16077a6a___RS_Erly.B 8345.JPG,Tomato___Early_blight,Potato___Early_blight,0.8749107122421265
+data/images/Potato___Late_blight/0085ef03-aec3-431a-99a1-de286e10c0cf___RS_LB 2949.JPG,Potato___Late_blight,Tomato___Late_blight,0.8689597249031067
+data/images/Tomato___Early_blight/8f709c55-ee65-4bb0-9291-6d5d79033c3f___RS_Erly.B 9603.JPG,Tomato___Early_blight,Tomato___Late_blight,0.8178417682647705
+data/images/Tomato___Early_blight/05fab431-cc13-4d6d-b4e1-912e0059c7c1___RS_Erly.B 8349.JPG,Tomato___Early_blight,Potato___Early_blight,0.807355523109436
+data/images/Potato___Late_blight/73366261-64f3-4219-a43a-97cda85474a9___RS_LB 3332.JPG,Potato___Late_blight,Tomato___Late_blight,0.6588091850280762
+data/images/Tomato___Late_blight/464d50a2-adf7-4a8d-b2e0-4fcb01b02fe6___RS_Late.B 5030.JPG,Tomato___Late_blight,Tomato___Early_blight,0.6270512938499451
+data/images/Potato___Late_blight/72b12e17-d76f-4254-a4af-3ed3c3859500___RS_LB 3334.JPG,Potato___Late_blight,Tomato___Late_blight,0.5675724744796753
+data/images/Potato___healthy/949cafd0-098b-497f-9590-f0fb8ccafc94___RS_HL 4168.JPG,Potato___healthy,Potato___Late_blight,0.542930006980896
+data/images/Tomato___Early_blight/511fb1ba-bef6-4144-9e05-461a66022cba___RS_Erly.B 8435.JPG,Tomato___Early_blight,Potato___Early_blight,0.5422202348709106
+data/images/Tomato___Early_blight/8ac21e2c-f953-4e96-8d43-e82dae24017e___RS_Erly.B 7459.JPG,Tomato___Early_blight,Tomato___Late_blight,0.509741485118866
