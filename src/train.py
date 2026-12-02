@@ -1,4 +1,13 @@
 """Train a model and select its checkpoint using validation macro-F1."""
+def train(args):
+    if args.init is not None:
+        args.init = args.init.expanduser()
+    if args.out is not None:
+        args.out = args.out.expanduser()
+
+    if min(args.epochs, args.batch_size) < 1:
+        raise ValueError("Epochs and batch size must be positive.")
+
 import argparse
 import hashlib
 import json
